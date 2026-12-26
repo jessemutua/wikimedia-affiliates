@@ -1,0 +1,72 @@
+﻿check,code,name,found,question
+Only in one table,MKD,Wikimedia MKD User Grup,Listed in organisations only,Should this group be in both tables?
+Due before the agreement,MKD,Wikimedia MKD User Grup,"Due 2024-03-22, agreement 2025-02-20",Was one of these dates entered wrongly?
+Due date behind the report,AU,Wikimedia Australia,"Report 2023-24 (en), due 2022-06-29, Compliant",Should the due date have moved on after this report?
+Due date behind the report,DK,Wikimedia Denmark,"Report 2024-25 (en), due 2022-06-29, Compliant",Should the due date have moved on after this report?
+Due date behind the report,ESP-WE,Wikiesfera Grupo de Usuarixs,"Report 2025-26 (en), due 2024-08-31, Compliant",Should the due date have moved on after this report?
+Due date behind the report,FR,Wikimedia France,"Report 2022-23 (fr), due 2022-06-29, Compliant",Should the due date have moved on after this report?
+Due date behind the report,HU,Wikimédia Magyarország,"Report 2024-25 (en), due 2023-05-01, Compliant",Should the due date have moved on after this report?
+Due date behind the report,IN-MR,Marathi Wikimedians User Group,"Report 2025-26 (en), due 2024-04-14, Report past due",Should the due date have moved on after this report?
+Due date behind the report,MLI,Wikimedians of Mali User Group,"Report 2023-24 (en), due 2022-11-18, Compliant",Should the due date have moved on after this report?
+Due date behind the report,MMR,Myanmar Wikimedia Community User Group,"Report 2024-25 (en), due 2024-01-30, Compliant",Should the due date have moved on after this report?
+Due date behind the report,PAN,Punjabi Wikimedians User Group,"Report 2023-24 (en), due 2023-12-09, Compliant",Should the due date have moved on after this report?
+Due date behind the report,TRK,Wikimedians of Turkic Languages User Group,"Report 2025-26 (en), due 2023-03-02, Compliant",Should the due date have moved on after this report?
+Due date behind the report,TUN,Wikimedia Tunisia User Group,"Report 2024-25 (en), due 2023-12-29, Compliant",Should the due date have moved on after this report?
+Due date behind the report,US-GAP,Georgia Piedmont Wikimedians User Group,"Report 2023-24 (en), due 2023-03-22, Compliant",Should the due date have moved on after this report?
+Due date behind the report,US-SAN,San Diego Wikimedians User Group,"Report 2025-26 (en), due 2024-09-23, Compliant",Should the due date have moved on after this report?
+Due date behind the report,VNM,Vietnam Wikimedians User Group,"Report 2023-24 (en), due 2023-09-27, Compliant",Should the due date have moved on after this report?
+Due date behind the report,WOW,Wikimedians for Offline Wikis User Group,"Report 2025-26 (en), due 2024-09-14, Compliant",Should the due date have moved on after this report?
+Due date behind the report,WSC,Wikisource Community User Group,"Report 2024-25 (en), due 2024-12-29, Compliant",Should the due date have moved on after this report?
+Due date behind the report,WiREN,Wikimedians in Residence Exchange Network User Group,"Report 2023-24 (en), due 2022-12-07, Compliant",Should the due date have moved on after this report?
+Compliant with an older report,KR,Wikimedia Korea,"Report 2022-23 (en), due 2025-07-30, Compliant",Is a newer report missing from the table?
+Compliant with an older report,LEV,Wikimedians of the Levant User Group,"Report 2022-23 [ar], due 2025-06-19, Compliant",Is a newer report missing from the table?
+Compliant with an older report,MATH,Wikimedia Community User Group Math,"Report 2022-23 (en), due 2025-08-15, Compliant",Is a newer report missing from the table?
+Compliant with an older report,WK?,Whose Knowledge?,"Report 2022-23 (en), due 2025-10-25, Compliant",Is a newer report missing from the table?
+"Late, but similar groups are not",TZA,Wikimedia Community User Group Tanzania,"2022-23 (en), May - Apr, due Jun: past due, but a matching group is Compliant",Why do matching groups have different results?
+"Late, but similar groups are not",WKW,WikiWomen's User Group,"2023-24 (en), Jul - Jun, due Aug: past due, but a matching group is Compliant",Why do matching groups have different results?
+Due month differs,AU,Wikimedia Australia,"Reporting month Oct, due 2022-06-29","Was an extension given, or is one of these wrong?"
+Due month differs,AZE,Azerbaijani Wikimedians User Group,"Reporting month Jul, due 2024-10-16","Was an extension given, or is one of these wrong?"
+Due month differs,BD,Wikimedia Bangladesh,"Reporting month May, due 2025-10-30","Was an extension given, or is one of these wrong?"
+Due month differs,BFA,Wikimédiens du Burkina Faso User Group,"Reporting month Jul, due 2025-11-05","Was an extension given, or is one of these wrong?"
+Due month differs,BWA,Wikimedia Community User Group Botswana,"Reporting month Jun, due 2025-03-01","Was an extension given, or is one of these wrong?"
+Due month differs,CO,Wikimedia Colombia,"Reporting month Aug, due 2025-06-01","Was an extension given, or is one of these wrong?"
+Due month differs,COG,Wikimedians of Republic of Congo User Group,"Reporting month Oct, due 2026-04-30","Was an extension given, or is one of these wrong?"
+Due month differs,CPY,Wikimedia Community User Group Cyprus,"Reporting month Jan, due 2025-03-03","Was an extension given, or is one of these wrong?"
+Due month differs,DK,Wikimedia Denmark,"Reporting month Oct, due 2022-06-29","Was an extension given, or is one of these wrong?"
+Due month differs,FR,Wikimedia France,"Reporting month Oct, due 2022-06-29","Was an extension given, or is one of these wrong?"
+Due month differs,GRC,Wikimedia Community User Group Greece,"Reporting month Apr, due 2025-08-19","Was an extension given, or is one of these wrong?"
+Due month differs,MAI,Maithili Wikimedians User Group,"Reporting month Jan, due 2025-03-07","Was an extension given, or is one of these wrong?"
+Due month differs,NWR-Hist,North-West Russia Wiki-Historians User Group,"Reporting month Jan, due 2025-11-03","Was an extension given, or is one of these wrong?"
+Due month differs,NY,Wikimedia New York City,"Reporting month Oct, due 2024-06-29","Was an extension given, or is one of these wrong?"
+Due month differs,TJK,Tajik Wikimedians User Group,"Reporting month Jan, due 2025-03-20","Was an extension given, or is one of these wrong?"
+Due month differs,TWG,Tremendous Wiktionary User Group,"Reporting month Jan, due 2024-10-25","Was an extension given, or is one of these wrong?"
+Due month differs,TWU,Tyap Wikimedians User Group,"Reporting month Jan, due 2024-08-07","Was an extension given, or is one of these wrong?"
+Due month differs,UGA,Wikimedia Community User Group Uganda,"Reporting month Jan, due 2026-07-14","Was an extension given, or is one of these wrong?"
+Due month differs,US-GAP,Georgia Piedmont Wikimedians User Group,"Reporting month Jan, due 2023-03-22","Was an extension given, or is one of these wrong?"
+Due month differs,US-IN,Wikimedians of Indiana User Group,"Reporting month Mar, due 2025-07-04","Was an extension given, or is one of these wrong?"
+Due month differs,VNM,Vietnam Wikimedians User Group,"Reporting month Jan, due 2023-09-27","Was an extension given, or is one of these wrong?"
+Due month differs,WIR,Women in Religion User Group,"Reporting month Jan, due 2025-08-05","Was an extension given, or is one of these wrong?"
+Due month differs,WOW,Wikimedians for Offline Wikis User Group,"Reporting month Jul, due 2024-09-14","Was an extension given, or is one of these wrong?"
+Due month differs,ZA,Wikimedia South Africa,"Reporting month Oct, due 2025-04-30","Was an extension given, or is one of these wrong?"
+Year is not 12 months,BFA,Wikimédiens du Burkina Faso User Group,Fiscal year Jul - Sept,What is the correct financial year?
+Year is not 12 months,CO,Wikimedia Colombia,Fiscal year May - Jun,What is the correct financial year?
+Year is not 12 months,US-IN,Wikimedians of Indiana User Group,Fiscal year Mar - Mar,What is the correct financial year?
+Year is not 12 months,ZA,Wikimedia South Africa,Fiscal year Jul - Jul,What is the correct financial year?
+No financial report,TH,Wikimedia Thailand,"Chap, financial report '-', Compliant",Chapters usually need one. Is there an exception?
+Unclear blank,BAQ,Basque Wikimedians User Group,"Financial report is '-', where similar groups say 'Not Required'","Does '-' mean not required, or not received?"
+Unclear blank,BLT,Black Lunch Table Wikimedians,"Financial report is '-', where similar groups say 'Not Required'","Does '-' mean not required, or not received?"
+Unclear blank,CMW,Wikimedians of Cameroon User Group,"Financial report is '-', where similar groups say 'Not Required'","Does '-' mean not required, or not received?"
+Unclear blank,GRC,Wikimedia Community User Group Greece,"Financial report is '-', where similar groups say 'Not Required'","Does '-' mean not required, or not received?"
+Unclear blank,H-GAPS,H-GAPS User Group,"Financial report is '-', where similar groups say 'Not Required'","Does '-' mean not required, or not received?"
+Unclear blank,KVL,Karavali Wikimedians User Group,"Financial report is '-', where similar groups say 'Not Required'","Does '-' mean not required, or not received?"
+Unclear blank,MAI,Maithili Wikimedians User Group,"Financial report is '-', where similar groups say 'Not Required'","Does '-' mean not required, or not received?"
+Unclear blank,MLT,Wikimedia Community User Group Malta,"Financial report is '-', where similar groups say 'Not Required'","Does '-' mean not required, or not received?"
+Unclear blank,MMR,Myanmar Wikimedia Community User Group,"Financial report is '-', where similar groups say 'Not Required'","Does '-' mean not required, or not received?"
+Unclear blank,NGA-HA,Hausa Wikimedians User Group,"Financial report is '-', where similar groups say 'Not Required'","Does '-' mean not required, or not received?"
+Unclear blank,SVK,Wikimedians of Slovakia User Group,"Financial report is '-', where similar groups say 'Not Required'","Does '-' mean not required, or not received?"
+Unclear blank,TWU,Tyap Wikimedians User Group,"Financial report is '-', where similar groups say 'Not Required'","Does '-' mean not required, or not received?"
+Unclear blank,WK?,Whose Knowledge?,"Financial report is '-', where similar groups say 'Not Required'","Does '-' mean not required, or not received?"
+Label written differently,AR,Wikimedia Argentina,2022-23 [spanish] | 2022-23 (spanish),"Can this follow the usual style, such as 2022-23 (es)?"
+Label written differently,MX,Wikimedia Mexico,2022-23 (spanish) | 2022-23 (spanish),"Can this follow the usual style, such as 2022-23 (es)?"
+Label written differently,NY,Wikimedia New York City,2022-23 (en) | 2021-2023 (en),"Can this follow the usual style, such as 2022-23 (es)?"
+Label written differently,WDG,WikiDonne User Group,2023-24 (italian) | Not Required,"Can this follow the usual style, such as 2022-23 (es)?"
